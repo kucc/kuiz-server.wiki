@@ -1,7 +1,8 @@
 ![스키마](https://user-images.githubusercontent.com/37537202/107509230-949e0980-6be5-11eb-9ec6-035b6adba471.png)
 
 
-## user 사용자 모델
+
+# 📝 user 사용자 모델
 - **id** : 식별자
 - **name** : 사용자 이름
 - **email** : 사용자 이메일
@@ -10,12 +11,12 @@
 - **isMember** : kucc멤버 여부 (기본 false)
 
 
-## category 카테고리 모델
+# 📝 category 카테고리 모델
 - **id** : 식별자
 - **name** : 카테고리 이름
 - **topic** : 카테고리 주제
 
-## quizBook 문제집 모델
+# 📝 quizBook 문제집 모델
 - **id** : 식별자
 - **categoryId** : 카테고리 id
 - **title** : 제목 
@@ -27,7 +28,7 @@
 - **createdAt** : 문제집 생성 시각 
 - **completed** : 문제집 완성 여부 (임시저장 기능용) (기본 false)
 
-## quiz 문제 모델
+# 📝 quiz 문제 모델
 - **id** : 식별자
 - **quizBookId** : 문제집 id
 - **quextion** : 문제 내용
@@ -40,7 +41,7 @@
 - **description** : 해설
 - **isChoice** : 객관식 여부 (기본 false)
 
-## ~~user_solve_quizBook~~ userSolveQuizBook 문제집-사용자 모델
+# 📝 ~~user_solve_quizBook~~ userSolveQuizBook 문제집-사용자 모델
 - **id** : 식별자
 - **userId** : 사용자 id
 - **quizBookId** : 문제집 id
